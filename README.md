@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.25180783"><img src="https://img.shields.io/badge/kernel%20DOI-10.5281%2Fzenodo.25180783-1E5A88?style=flat" alt="Kernel DOI 10.5281/zenodo.25180783"></a>
+  <a href="https://hexagonmath.org/abs/2612.01993"><img src="https://img.shields.io/badge/Hexagon-2612.01993-1E5A88?style=flat" alt="Hexagon 2612.01993"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/paper-CC%20BY%204.0-0A131E?style=flat" alt="Paper: CC BY 4.0"></a>
   <a href="https://github.com/AlienMuse/hyperion-tt"><img src="https://img.shields.io/badge/code-Apache%202.0-0A131E?style=flat" alt="Code: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/pages-35-536372?style=flat" alt="35 pages">
@@ -72,7 +73,7 @@ The paper is organised around one trusted core and the discipline that lets it c
 | [`CITATION.cff`](CITATION.cff) | the citation record, with both DOIs |
 | [`LICENSE`](LICENSE) | the licence of the text, CC BY 4.0 |
 
-The LaTeX source is not kept here: it is public through the Hexagon record of the paper, whose identifier is added when the record is published. The kernel, its libraries, the benchmark, the rule ledger and the cross-check material are in the kernel repository, [`AlienMuse/hyperion-tt`](https://github.com/AlienMuse/hyperion-tt).
+The LaTeX source is not kept here: it is public through the Hexagon record of the paper, [2612.01993](https://hexagonmath.org/abs/2612.01993) (under review). The kernel, its libraries, the benchmark, the rule ledger and the cross-check material are in the kernel repository, [`AlienMuse/hyperion-tt`](https://github.com/AlienMuse/hyperion-tt).
 
 ## How to reproduce and verify
 

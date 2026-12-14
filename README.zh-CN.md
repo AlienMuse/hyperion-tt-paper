@@ -4,6 +4,7 @@
 
 <p align="center">
   <a href="https://doi.org/10.5281/zenodo.25180783"><img src="https://img.shields.io/badge/kernel%20DOI-10.5281%2Fzenodo.25180783-1E5A88?style=flat" alt="Kernel DOI 10.5281/zenodo.25180783"></a>
+  <a href="https://hexagonmath.org/abs/2612.01993"><img src="https://img.shields.io/badge/Hexagon-2612.01993-1E5A88?style=flat" alt="Hexagon 2612.01993"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/paper-CC%20BY%204.0-0A131E?style=flat" alt="Paper: CC BY 4.0"></a>
   <a href="https://github.com/AlienMuse/hyperion-tt"><img src="https://img.shields.io/badge/code-Apache%202.0-0A131E?style=flat" alt="Code: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/pages-35-536372?style=flat" alt="35 pages">
@@ -72,7 +73,7 @@ Hyperion-TT 是用 Rust 写的同伦类型论证明检查内核。可信部分 1
 | [`CITATION.cff`](CITATION.cff) | 引用记录，含两个 DOI |
 | [`LICENSE`](LICENSE) | 正文的许可，CC BY 4.0 |
 
-LaTeX 源码不放在这里：它随论文的 Hexagon 记录公开，编号在记录发布后补上。内核、它的库、基准、规则账本与交叉核对材料在内核仓库 [`AlienMuse/hyperion-tt`](https://github.com/AlienMuse/hyperion-tt)。
+LaTeX 源码不放在这里：它随论文的 Hexagon 记录公开，[2612.01993](https://hexagonmath.org/abs/2612.01993)（审稿中）。内核、它的库、基准、规则账本与交叉核对材料在内核仓库 [`AlienMuse/hyperion-tt`](https://github.com/AlienMuse/hyperion-tt)。
 
 ## 如何复现与验证
 
