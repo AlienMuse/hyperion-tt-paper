@@ -29,6 +29,18 @@ Vincent Liu · [WiseMotif.ai](https://wisemotif.ai) · Version 1.0.0 · December
 
 A research paper of the GAI-MUA programme of WiseMotif.ai.
 
+## Contents
+
+- [Abstract](#abstract)
+- [What the paper does and does not claim](#what-the-paper-does-and-does-not-claim)
+- [The architecture of the paper](#the-architecture-of-the-paper)
+- [Contents of the repository](#contents-of-the-repository)
+- [How to reproduce and verify](#how-to-reproduce-and-verify)
+- [The figure of the banner](#the-figure-of-the-banner)
+- [Citation](#citation)
+- [Authorship and the use of AI](#authorship-and-the-use-of-ai)
+- [Licence](#licence)
+
 ## Abstract
 
 Hyperion-TT is a proof-checking kernel for homotopy type theory, written in Rust. Its trusted part has 11,972 lines, no dependencies and no unsafe code, and a single core decides the judgements of three regimes: strict dependent type theory; De Morgan cubical type theory with composition, Glue types and higher inductive types; and a directed regime with the type 2, extension types and topes. The core decides the three regimes that the systems it is compared with implement separately, and a rule of the kernel makes transport along ua compute definitionally for variable e and x. In the libraries that accompany the kernel, univalence is a theorem, Σ (u : Equiv A B → A = B). isEquiv u, derived without axioms, with that rule as the only addition to the calculus. The paper describes the calculus, the implementation — an interned term arena, normalization by evaluation with typed spines, and a face lattice held in machine words — the argument for trusting the kernel, and a layer of search and acceleration that lies outside the trusted base and whose output the kernel rechecks in every case. Results are compared with Cubical Agda and Rzk on shared statements. The paper reports measured performance together with its protocol, including a regression found and repaired by interleaved comparison, and a negative result: on the search spaces measured, a GPU filter does not outperform a multithreaded CPU. The limits are part of the result. The meta-theory of the combined calculus is not mechanized, and definitional ua-beta is a kernel rule justified by an argument given in the text and not checked by any external system. No mathematical discovery is claimed; the paper reports a system.
@@ -39,10 +51,23 @@ The subject is a system. The paper states a calculus, the kernel that decides it
 
 - **No mathematical discovery is claimed.** The words "machine-assisted mathematical discovery" in the title name the intended application, not a result of this paper. The paper reports a kernel and the libraries it replays.
 - **The meta-theory is not mechanized.** The three regimes are composed by a separation discipline — at most one kind of interval is bound in a context — and justified by models and by the tests, not by a proof inside a proof assistant.
-- **Definitional ua-beta is a kernel rule without external confirmation.** The rule, stated in §3.4, is argued in the text, and it is the only claim of the system for which no external system confirms the behaviour: Cubical Agda rejects the open instance the kernel accepts, and the comparison is recorded rather than smoothed over.
+- **Definitional ua-beta is a kernel rule without external confirmation.** The rule, stated in §3.4, is argued in the text, and it is the only claim of the system for which no external system confirms the behaviour: Cubical Agda rejects the open instance the kernel accepts, and the comparison is recorded without qualification.
 - **The GPU result is negative.** On the search spaces measured, the shader is faster than the lane-wise filter at 2^20 tables and at 2^24 it is close to a 20-thread CPU but does not exceed it. No speed-up over the multithreaded CPU is claimed.
 - **No performance comparison with other proof checkers.** The benchmark table is a regression protocol on one machine, not a comparison of systems.
-- **Linux is a target, not a report.** Version 1.0.0 was built and measured on Windows x86-64; the Linux check of the release is a compilation and linting for the target with no execution, and continuous integration is the first Linux run.
+- **Linux is a reported run.** Version 1.0.0 was built and measured on Windows x86-64; the Linux check of the release is a compilation and linting for the target with no execution, and continuous integration of the kernel repository is the first Linux run, which passes on `ubuntu-latest`.
+
+| At a glance | |
+|---|---|
+| Length | 35 pages, eleven sections and three appendices |
+| Subject | a proof-checking kernel for homotopy type theory, and the argument for trusting it |
+| Trusted base | 11,972 of 15,000 lines, zero dependencies, no `unsafe` |
+| Claims | a calculus, a kernel, a trust argument, measurements — and no mathematical discovery |
+| Records | doi:[10.5281/zenodo.25180216](https://doi.org/10.5281/zenodo.25180216) · Hexagon [2612.01993](https://hexagonmath.org/abs/2612.01993) |
+| Companion | the kernel repository, [`AlienMuse/hyperion-tt`](https://github.com/AlienMuse/hyperion-tt) |
+
+<p align="center">
+  <img src="assets/architecture.png" alt="The architecture the paper describes: sources, parser and expander, tactic engine and search outside the trusted base; inside it, one kernel deciding four judgements across the strict, cubical and directed regimes" width="100%">
+</p>
 
 ## The architecture of the paper
 
@@ -69,6 +94,7 @@ The paper is organised around one trusted core and the discipline that lets it c
 | [`paper/Hyperion-TT-v1.0.0.pdf`](paper/Hyperion-TT-v1.0.0.pdf) | the paper, as deposited at Zenodo, byte for byte |
 | [`SHA256SUMS`](SHA256SUMS) | SHA-256 of the PDF |
 | [`assets/banner.png`](assets/banner.png) | the banner, 4800 × 1800 |
+| [`assets/architecture.png`](assets/architecture.png) | the architecture figure, 3200 × 1800 |
 | [`assets/social-preview.png`](assets/social-preview.png) | the social preview, 1280 × 640 |
 | [`CITATION.cff`](CITATION.cff) | the citation record, with both DOIs |
 | [`LICENSE`](LICENSE) | the licence of the text, CC BY 4.0 |
